@@ -58,7 +58,7 @@ header {
     align-items:left;
 }
 #center-header{
-
+    align-items: center;
 }
 #right-header{
     align-items:right;
