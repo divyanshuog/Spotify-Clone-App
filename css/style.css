@@ -1,0 +1,282 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Circular Std', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: #121212;
+    color: #b3b3b3;
+    line-height: 1.6;
+    height: 100vh;
+    overflow: hidden;
+    /* Prevent body scroll, handle in main */
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #ffffff;
+    margin-bottom: 0.5em;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #ffffff;
+}
+
+/* Layout */
+#app {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+/* Header */
+header {
+    display:flex;
+    flex-direction: row;
+    gap:10px;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #000000;
+    text-align: center;
+}
+
+#left-header{
+    align-items:left;
+}
+#center-header{
+
+}
+#right-header{
+    align-items:right;
+}
+#right-header img{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    padding:5px;
+    background-color:white;
+}
+#right-header i:nth-child(3){
+    width: 70px;
+    height: 70px;
+}
+
+/* Main Viewport */
+
+#main-viewport {
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: space-between;
+    padding: 10px;
+    overflow: hidden;
+    /* layout for sidebar + content */
+}
+
+#left-viewport {
+    width: 20%;
+    background-color:#121212;
+    border-radius: 10px;
+    padding: 15px;
+    overflow: auto;
+}
+
+#center-viewport {
+    width: 60%;
+    background-color: #121212;
+    border-radius: 10px;
+    padding: 15px;
+    overflow: auto;
+}
+
+#right-viewport {
+    width: 20%;
+    background-color: #121212;
+    border-radius: 10px;
+    padding: 15px;
+    overflow: auto;
+}
+
+/* Player Bar Styles */
+#player {
+    background-color: #000000;
+    height: 300px;
+    padding: 0 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    z-index: 100;
+}
+
+/* Player Left - Song Info */
+.player-left {
+    display: flex;
+    align-items: center;
+    width: 30%;
+    min-width: 180px;
+}
+
+.album-art {
+    height: 56px;
+    width: 56px;
+    background-color: #b3b3b3;
+    /* Placeholder color */
+    margin-right: 14px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.song-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    margin-right: 24px;
+}
+
+.song-title {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.song-title:hover {
+    text-decoration: underline;
+}
+
+.song-artist {
+    font-size: 11px;
+    color: #b3b3b3;
+    cursor: pointer;
+}
+
+.song-artist > a:hover {
+    text-decoration: underline;
+    color: #ffffff;
+}
+
+.like-btn {
+    color: #1ed760;
+    /* Spotify Green for checked state */
+}
+
+.like-btn:hover {
+    transform: scale(1.05);
+}
+
+
+/* Player Center - Controls */
+.player-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 40%;
+    max-width: 722px;
+}
+
+.player-controls {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 8px;
+}
+
+.icon-btn {
+    background: none;
+    border: none;
+    color: #b3b3b3;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.2s;
+}
+
+.icon-btn:hover {
+    color: #fff;
+}
+
+.play-btn {
+    font-size: 32px;
+    /* Larger play button */
+    color: #fff;
+    transition: transform 0.1s;
+}
+
+.play-btn:hover {
+    transform: scale(1.05);
+}
+
+.playback-bar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    color: #a7a7a7;
+}
+
+.progress-bar {
+    height: 4px;
+    width: 100%;
+    background-color: #4f4f4f;
+    border-radius: 2px;
+    position: relative;
+    cursor: pointer;
+}
+
+.progress-bar:hover .progress {
+    background-color: #1db954;
+    /* Green on hover */
+}
+
+.progress {
+    width: 50%;
+    /* Start at 30% for demo */
+    height: 100%;
+    background-color: #fff;
+    border-radius: 2px;
+}
+
+
+/* Player Right - Volume/Options */
+.player-right {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    width: 30%;
+    min-width: 180px;
+    gap: 16px;
+    /* Spacing between right icons */
+}
+
+.volume-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 120px;
+}
+
+.volume-bar {
+    height: 4px;
+    width: 100%;
+    background-color: #4f4f4f;
+    border-radius: 2px;
+}
